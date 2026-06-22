@@ -1,0 +1,72 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1a1a1a;
+    color: #fff;
+    padding: 20px;
+}
+
+h1.main-title {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #ff4500;
+}
+
+/* Flexbox Container */
+.gallery-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Flexbox Items (Box-yada Sawirrada) */
+.gallery-item {
+    background-color: #262626;
+    border: 1px solid #333;
+    border-radius: 8px;
+    width: 280px;
+    text-align: center;
+    padding: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+.gallery-item img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #ff4500;
+    margin-bottom: 15px;
+}
+
+.gallery-item h2 {
+    font-size: 1.4rem;
+    color: #ff4500;
+    margin-bottom: 10px;
+}
+
+.gallery-item p {
+    font-size: 1rem;
+    color: #ccc;
+    line-height: 1.4;
+}
+
+/* Qaybta Audio-ga */
+.audio-section {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #333;
+    border-radius: 8px;
+}
+
+.audio-section h3 {
+    margin-bottom: 10px;
+    color: #ff4500;
+}
